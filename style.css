@@ -1,0 +1,31 @@
+body {
+    background-color: hwb(210 25% 9%); /* Light gray background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1 {
+    color: #000000; /* Dark text color */
+    text-align: center; /* Center the heading */
+}
+p {
+    color: #020000; /* Dark gray text color */
+    font-size: 18px; /* Increase font size */
+    margin: 20px; /* Add some margin around the paragraph */
+}
+a {
+    color: #da0808; /* Blue text color for links */
+    text-decoration: none; /* Remove underline from links */
+    transition: color 0.3s ease, background-color 0.3s ease;
+
+}
+a:hover {
+    color: #ffffff;
+    background-color: #235386;
+    padding: 2px 5px;
+    border-radius: 10px;
+
+}
+#name {
+    color: #da0808; /* Red text color for the name */
+    font-weight: bold; /* Make the name bold */
+    background-color: #e00d0d;
+}
